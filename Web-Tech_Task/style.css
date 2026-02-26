@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+/* Navbar */
+nav {
+    background: #4285F4;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+    background: #34A853;
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.btn {
+    background: white;
+    color: #34A853;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* Info Section */
+.info {
+    padding: 40px;
+    text-align: center;
+    background: white;
+}
+
+/* Pages */
+.page {
+    padding: 40px;
+    text-align: center;
+    background: white;
+    max-width: 500px;
+    margin: 40px auto;
+}
+
+/* Form */
+form input {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+form button {
+    background: #4285F4;
+    color: white;
+    padding: 10px;
+    border: none;
+    width: 100%;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #222;
+    color: white;
+    margin-top: 40px;
+}

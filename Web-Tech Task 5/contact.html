@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+      <nav>
+          <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="menu.html">Menu</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        
+        <section class="contact-section">
+            <h1>Contact Form</h1>
+            
+            <div class="form-card">
+                <form id="contactForm">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" placeholder="Enter your name" />
+                    
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" placeholder="Enter your email" />
+                    
+                    <label for="mob">Mobile Number:</label>
+                    <input type="text" id="mob" placeholder="Enter your mobile number" />
+                    
+                    <label for="subject">Subject:</label>
+                    <select id="subject">
+                        <option value="">Select subject</option>
+                        <option>Table Booking</option>
+                        <option>Feedback</option>
+                        <option>Catering</option>
+                        <option>Other</option>
+                    </select>
+                    
+                    <label for="message">Message:</label>
+                    <textarea
+                    id="message"
+                    rows="4"
+                    placeholder="Enter your message"
+                    ></textarea>
+                    
+                    <div class="buttons">
+                        <button type="submit">Submit</button>
+                        <button type="reset">Reset</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+        
+        <footer>
+            <p>© 2024 Aman's Restaurant. All rights reserved</p>
+        </footer>
+        <script src="script.js"></script>
+  </body>
+</html>
